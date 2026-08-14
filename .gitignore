@@ -1,0 +1,6 @@
+Vencord/
+Vesktop/
+MooncordBuild/
+MooncordPluginsBuild/
+*.zip
+node_modules/
